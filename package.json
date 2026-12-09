@@ -1,0 +1,1 @@
+{"description":"A sharp one-sentence SOL/USD call for tomorrow, 10 December 2026","license":"MIT","main":"main.ts","name":"makefun-sol-tomorrow-call","scripts":{"start":"npx tsx main.ts"},"type":"module","version":"1.0.0"}
